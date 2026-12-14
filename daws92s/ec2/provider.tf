@@ -5,6 +5,14 @@ terraform {
       version = "6.70.0"
     }
   }
+  
+  backend "s3" {
+    bucket = "terraform-remote-state-92s"
+    key = "remote-state-tf-practice.tfstate"
+    region = "us-east-1"
+    encrypt = true
+    use_lockfile = true
+  }
 }
 
 provider "aws" {

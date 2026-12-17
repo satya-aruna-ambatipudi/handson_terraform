@@ -3,11 +3,11 @@ resource "aws_security_group" "main" {
   description = "Allow traffic for ${var.sg_name}"
   vpc_id      = var.vpc_id
 
-  egress = {
+  egress {
     from_port = 0
     to_port = 0
     protocol = "-1"
-    cidr_block = ["0.0.0.0/0"]
+    cidr_blocks = ["0.0.0.0/0"]
   }
 
   tags = merge (

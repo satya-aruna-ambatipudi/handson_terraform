@@ -68,18 +68,18 @@ variable "component" {
 variable "instances" {
     type = map(map(string))
     default = {
-    #   mongodb = {
-    #     instance_type = "t3.micro"
-    #     port_no = 27017
-    #   },
-    #   redis = {
-    #     instance_type = "t3.micro"
-    #     port_no = 6379
-    #   }
-    #   mysql = {
-    #     instance_type = "t3.micro"
-    #     port_no = 3306
-    #   },
+      mongodb = {
+        instance_type = "t3.micro"
+        port_no = 27017
+      },
+      redis = {
+        instance_type = "t3.micro"
+        port_no = 6379
+      }
+      mysql = {
+        instance_type = "t3.micro"
+        port_no = 3306
+      },
       frontend = {
         instance_type = "t3.micro"
         port_no = 80
